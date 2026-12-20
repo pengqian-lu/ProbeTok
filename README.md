@@ -94,6 +94,9 @@ probetok score \
   --out scored_predictions.jsonl
 ```
 
+- **Sentence splitting on new datasets**: ProbeTok probes at each sentence boundary, so splitting accuracy directly affects detection quality. The built-in splitter ([probetok/splitter.py](probetok/splitter.py)) targets standard English prose (common abbreviations, decimals, and line-leading lists). Before applying ProbeTok to datasets with different formatting (such as non-English text, inline numbering, code, or tables), adapt the splitting rules or pass pre-split `sentences` in your JSONL input so every check lands on a clean sentence boundary.
+- **Zero-shot scope**: Zero-shot external scoring transfers best in RAG settings where retrieved documents are provided. The released closed-book checkpoint is trained on factual QA (TriviaQA), so for other non-RAG domains we recommend training on a small in-domain set (Scenario C).
+
 ### Scenario C: Training on Your Own Data
 
 Roughly 500 labeled responses are enough to train a strong detector. Prepare a JSONL file with `train`, `val`, and `test` splits:
