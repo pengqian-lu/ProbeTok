@@ -5,6 +5,7 @@ import json
 import math
 import random
 import shutil
+import sys
 from pathlib import Path
 from typing import Any, Sequence
 
@@ -467,15 +468,29 @@ def train_probetok(
         if cfg.patience > 0 and stale >= cfg.patience:
             break
 
-    best_ep = best_epoch or 1
-    best_ckpt_name = "ckpt_best.pt"
-    shutil.copyfile(out / f"ckpt_epoch{best_ep:02d}.pt", out / best_ckpt_name)
+    if best_epoch > 0:
+        best_val_ep: int | None = best_epoch
+        best_val_out = best_val_auc
+        best_ckpt_name = "ckpt_best.pt"
+        shutil.copyfile(out / f"ckpt_epoch{best_epoch:02d}.pt", out / best_ckpt_name)
+        test_auc_out = next((h["test_auc"] for h in history if h["epoch"] == best_epoch), float("nan"))
+    else:
+        last_ep = history[-1]["epoch"] if history else 1
+        print(
+            "[probetok] Warning: no valid binary validation AUROC; saving ckpt_last.pt instead of ckpt_best.pt",
+            file=sys.stderr,
+        )
+        best_val_ep = None
+        best_val_out = float("nan")
+        best_ckpt_name = "ckpt_last.pt"
+        shutil.copyfile(out / f"ckpt_epoch{last_ep:02d}.pt", out / best_ckpt_name)
+        test_auc_out = history[-1]["test_auc"] if history else float("nan")
 
     summary = {
-        "best_val_epoch": best_ep,
-        "best_val_auc": best_val_auc,
+        "best_val_epoch": best_val_ep,
+        "best_val_auc": best_val_out,
         "best_checkpoint": best_ckpt_name,
-        "test_auc": next((h["test_auc"] for h in history if h["epoch"] == best_ep), float("nan")),
+        "test_auc": test_auc_out,
         "sigma_emb_measured": float(emb_stats["sigma_emb_measured"]),
         "sigma_emb_used": sigma_emb_used,
         "sigma_emb_paper_ref": EMB_STD.get(cfg.backbone),

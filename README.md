@@ -9,8 +9,8 @@ Official code, checkpoints, and datasets for the ICLR 2027 paper **ProbeTok: Rea
 Most hallucination detectors either wait for the full response or run a separate detector model. ProbeTok turns a frozen LLM generator into a real-time sentence-level hallucination detector by appending a single learned probe token after each sentence, reading a linear score, and removing the probe from the cache so generation is unchanged.
 
 - **RAG and non-RAG**: Works both with retrieved documents (RAG) and without them (closed-book generation), with checkpoints included for both.
-- **Low overhead**: No extra detector model (0 GB extra VRAM), 8K–16K trainable parameters, and 1.2% extra generation time on L40 GPUs.
-- **Two variants**: **ProbeTok-sel** (default, intermediate readout layer, higher accuracy and faster) and **ProbeTok-last** (final readout layer).
+- **Low overhead**: No extra detector model (0 GB for an additional LM), 8K–16K trainable parameters, and 1.2% extra generation time on L40 GPUs.
+- **Two variants**: **ProbeTok-sel** (default, intermediate readout layer, higher accuracy and faster offline scoring and training) and **ProbeTok-last** (final readout layer).
 - **Closed-source models**: An open host LLM (e.g., Qwen3.5) with its ProbeTok checkpoint can score responses from any external model without access to its hidden states.
 
 ## 2. Installation
@@ -25,7 +25,7 @@ bash setup.sh
 - **CPU table check (Level 1)**: CPU only, ~5–10 seconds.
 - **Inference and re-scoring (Level 2)**: One GPU with >= 24 GB VRAM.
 - **From-scratch training (Level 3)**: One 40–48 GB GPU recommended.
-- **Model download access**: Gemma-4-E4B-it and Ministral-3-8B-Instruct-2512 require accepting their license on Hugging Face and logging in with `huggingface-cli login`.
+- **Model download access**: Gemma-4-E4B-it and Ministral-3-8B-Instruct-2512 require accepting their license on Hugging Face and logging in with `hf auth login`.
 - **Using local models**: If your machine has no internet access or you already downloaded the model weights locally, set `PROBETOK_MODEL_PATH_QWEN35` (or the corresponding variable for other models) to your local model folder and pass `--local-files-only`.
 - **Optional Qwen3.5 speedup**: Install flash-linear-attention and triton if desired, otherwise ProbeTok falls back automatically to PyTorch.
 
@@ -58,7 +58,7 @@ for sent in out["sentences"]:
     print(f"[logit={sent['logit']:+.3f} prob={sent['prob']:.3f}] {sent['text']}")
 ```
 
-- **Without a validation set**: Use the continuous scores (`logit` or `prob`, higher means higher hallucination risk). By default `generate_with_detection` keeps `threshold=None` and sets `flagged=None`.
+- **Without a validation set**: Use the continuous scores (`logit` or uncalibrated sigmoid score `prob`, higher means higher hallucination risk). By default `generate_with_detection` keeps `threshold=None` and sets `flagged=None`.
 - **With a validation set**: Tune a cutoff (e.g., via `tune_threshold_max_f1(val_logits, val_labels)`) and pass `threshold=thr`:
 
 ```python
@@ -130,7 +130,7 @@ All scripts default to the bundled [data/](data/) directory, so `--data-dir` is 
 
 ### Level 1: CPU Tables (5–10 s)
 
-Pass `--label-key y_paper_v0` to match published numbers exactly, or `--label-key y` for the fixed default labels:
+Recomputes core ProbeTok and internal Last-H AUROC tables from archived logits and checks 35 published quantities. Pass `--label-key y_paper_v0` to match published numbers exactly, or `--label-key y` for the fixed default labels:
 
 ```bash
 python scripts/reproduce_level1_tables.py --label-key y_paper_v0 --check-paper --per-condition
@@ -139,7 +139,7 @@ python scripts/reproduce_level1_tables.py --label-key y
 
 ### Level 2: GPU Checkpoint Re-Scoring
 
-Re-score released checkpoints on frozen backbones and verify agreement with archived predictions:
+Re-score 8 Base RAGTruth checkpoints across all four backbones and verify numerical agreement with archived predictions:
 
 ```bash
 python scripts/reproduce_level2_score.py
@@ -160,12 +160,14 @@ python scripts/reproduce_level3_train.py \
   --out runs/ministral3_rt
 ```
 
-| Evaluation Set | From-Scratch Mean AUROC (default `y`) | Paper Reference (paper `y_paper_v0`) |
+| Evaluation Set | Independent Retraining (default settings) | Paper 3-Seed Reference |
 | --- | :---: | :---: |
 | Base 8 conditions (ProbeTok-sel) | 0.806 | 0.790 |
 | Expanded 8 conditions (ProbeTok-sel) | 0.836 | 0.828 |
 | Closed-book TriviaQA 4 conditions (ProbeTok-sel) | 0.870 | 0.867 |
 | Base 8 conditions (Last-H selected layer) | 0.793 | 0.787 |
+
+Independent retraining uses default seed 58 and default `y` labels, so small differences from the 3-seed paper reference reflect both seed variation and label fixes on the Base benchmark.
 
 ### Online Equivalence and Latency
 
@@ -190,4 +192,4 @@ python scripts/benchmark_latency.py --backbone ministral3 --limit 8
 - **Label versions**: The default label field `y` fixes a small number of labeling issues in the original dataset, which slightly improves performance. To reproduce the exact numbers reported in the paper, pass `--label-key y_paper_v0`.
 - **Not included**: External third-party detectors (Lettuce, MiniCheck, ReDeEP, LUMINA, TMSF, MVA, SIVR, SinkProbe, TSV) and exploratory or annotation scripts are omitted.
 
-**License**: Code is released under MIT ([LICENSE](LICENSE)). Newly released responses, splits, and annotations under [data/](data/) are released under CC-BY-4.0, subject to upstream dataset and model licenses.
+**License**: Code is released under MIT ([LICENSE](LICENSE)). Newly released responses, splits, annotations, checkpoints, and archived predictions are released under CC-BY-4.0, subject to upstream dataset and model licenses.

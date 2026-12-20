@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Level-1 CPU reproduction of all ProbeTok and internal Last-H tables from archived logits."""
+"""Level-1 CPU reproduction of core ProbeTok and internal Last-H AUROC tables from archived logits (checks 35 published quantities plus blind-label agreement counts and Table A3 SDs)."""
 from __future__ import annotations
 
 import argparse
@@ -294,11 +294,11 @@ def main() -> int:
         orig_field = "paper_v0" if args.label_key == "y_paper_v0" else "sol_v1_clean"
         astra_field = "astra_blind_v0" if args.label_key == "y_paper_v0" else "astra_blind"
 
-        def run_full_orig() -> float:
+        def run_full_orig() -> tuple[float, float]:
             per_cond: dict[str, list[float]] = {}
             for cond in RAG_CONDITIONS:
                 per_cond[cond] = [_eval_file(pred_path_fn(cond, sm), base_labels[cond]) for sm in seeds_or_mems]
-            return _seed_mean_sd(per_cond)[0]
+            return _seed_mean_sd(per_cond)
 
         def run_subset(mode: str) -> tuple[float, float]:
             per_cond: dict[str, list[float]] = {}
@@ -330,7 +330,10 @@ def main() -> int:
                 per_cond[cond] = vals
             return _seed_mean_sd(per_cond)[0], _seed_mean_sd(per_cond)[1]
 
-        return run_full_orig(), run_subset("astra")[0], run_subset("agreed")[0]
+        orig_m, orig_s = run_full_orig()
+        ast_m, ast_s = run_subset("astra")
+        agr_m, agr_s = run_subset("agreed")
+        return orig_m, orig_s, ast_m, ast_s, agr_m, agr_s
 
     print(
         f"\n=== Table A3 (Expanded Train Set on GPT-6 Astra Blind Labels: "
@@ -340,7 +343,7 @@ def main() -> int:
     print(f"  Agreement V1 (cleaned labels): {100.0 * v1_po:.2f}% ({v1_ag:,}/{astra_cmp_sent:,}), kappa={v1_k:.3f}")
     def _exp_last_path(c: str, sm: int) -> Path:
         if c in RT_CASES:
-            mem = {7: "i101", 58: "i102", 123: "i103"}[sm]
+            mem = {58: "i101", 7: "i102", 123: "i103"}[sm]
             return PRED_ROOT / f"expanded_last/{c}_P1-{mem}.jsonl.gz"
         return PRED_ROOT / f"base_last/{c}_s{sm}.jsonl.gz"
 
@@ -357,7 +360,7 @@ def main() -> int:
         lambda c, m: PRED_ROOT / (f"lasth_expanded/{c}_selected_{m}.jsonl.gz" if c in RT_CASES else f"lasth_base/{c}_selected_{m}.jsonl.gz"),
         ("i101", "i102", "i103")
     )
-    a_pt_last = _eval_astra(_exp_last_path, (7, 58, 123))
+    a_pt_last = _eval_astra(_exp_last_path, (58, 7, 123))
     a_pt_sel = _eval_astra(_exp_sel_path, ("i101", "i102", "i103"))
     for name, tup in [
         ("Last-H (last layer)", a_lh_last),
@@ -365,7 +368,10 @@ def main() -> int:
         ("ProbeTok-last", a_pt_last),
         ("ProbeTok-sel", a_pt_sel),
     ]:
-        print(f"  {name:24s} | Orig: {tup[0]:.3f} | Astra: {tup[1]:.3f} | Agreed: {tup[2]:.3f}")
+        print(
+            f"  {name:24s} | Orig: {tup[0]:.3f} ± {tup[1]:.3f} | "
+            f"Astra: {tup[2]:.3f} ± {tup[3]:.3f} | Agreed: {tup[4]:.3f} ± {tup[5]:.3f}"
+        )
 
     # 3. Cross-Generator Black-Box Transfer (off-diagonal average)
     print("\n=== Cross-Generator Black-Box Transfer (Off-Diagonal 12 Pairs x 2 Datasets) ===")
@@ -432,7 +438,7 @@ def main() -> int:
             f"ProbeTok-last (i101-103): {r13_exp_last[task_name]:.3f} | ProbeTok-sel: {r13_res[task_name]['sel']:.3f}"
         )
     print(
-        f"  Note: Table A40 overall TP->RT ProbeTok-last ({tp2rt_l_m:.3f}) uses i101-103 seeds, "
+        f"  Note: Table A42 overall TP->RT ProbeTok-last ({tp2rt_l_m:.3f}) uses i101-103 seeds, "
         f"whereas Table A44 QA ({r13_res['QA']['last']:.3f}) reports the Table A40/A42-adjacent s7/58/123 seeds."
     )
 
@@ -479,10 +485,13 @@ def main() -> int:
             ("Table A3 Orig LH-last", a_lh_last[0], 0.737),
             ("Table A3 Orig LH-sel", a_lh_sel[0], 0.791),
             ("Table A3 Orig PT-last", a_pt_last[0], 0.812),
+            ("Table A3 Orig PT-last SD", a_pt_last[1], 0.006),
             ("Table A3 Orig PT-sel", a_pt_sel[0], 0.828),
-            ("Table A3 PT-last Blind", a_pt_last[1], 0.801),
-            ("Table A3 PT-sel Blind", a_pt_sel[1], 0.818),
-            ("Table A3 PT-sel Agreed", a_pt_sel[2], 0.853),
+            ("Table A3 PT-last Blind", a_pt_last[2], 0.801),
+            ("Table A3 PT-last Blind SD", a_pt_last[3], 0.007),
+            ("Table A3 PT-sel Blind", a_pt_sel[2], 0.818),
+            ("Table A3 PT-last Agreed SD", a_pt_last[5], 0.008),
+            ("Table A3 PT-sel Agreed", a_pt_sel[4], 0.853),
             ("OOD RT->TP PT-last", rt2tp_l_m, 0.805),
             ("OOD RT->TP PT-sel", rt2tp_s_m, 0.810),
             ("OOD TP->RT PT-last", tp2rt_l_m, 0.599),

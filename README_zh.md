@@ -9,8 +9,8 @@ ICLR 2027 论文 **ProbeTok: Real-Time Hallucination Detection in RAG with One S
 大多数幻觉检测器要么等完整回答生成完，要么需要运行一个独立检测模型。ProbeTok 在每句话生成后追加 1 个可学习探针 token，读出线性分数后立即从缓存移除，从而把冻结的 LLM 生成器本身变成实时句级幻觉检测器，且不改变原生成结果。
 
 - **同时支持 RAG 与非 RAG**：既可用于带检索文档的 RAG，也可用于无文档的闭卷生成，两类权重均已附带。
-- **极低开销**：无需额外检测模型（0 GB 额外显存），仅训练 8K–16K 参数，L40 GPU 上仅增加 1.2% 生成耗时。
-- **两个版本**：**ProbeTok-sel**（默认，从中间层读出，精度更高、速度更快）和 **ProbeTok-last**（从末层读出）。
+- **极低开销**：无需额外检测模型（额外语言模型显存为 0 GB），仅训练 8K–16K 参数，L40 GPU 上仅增加 1.2% 生成耗时。
+- **两个版本**：**ProbeTok-sel**（默认，从中间层读出，精度更高，离线打分与训练更快）和 **ProbeTok-last**（从末层读出）。
 - **闭源模型检测**：用开源宿主 LLM（如 Qwen3.5）加载自身 ProbeTok 权重，即可在无需访问隐藏状态的情况下为外部模型回答打分。
 
 ## 2. 安装
@@ -25,7 +25,7 @@ bash setup.sh
 - **CPU 表格核验（1 级）**：仅需 CPU，约 5–10 秒。
 - **推理与重打分（2 级）**：单卡 >= 24 GB 显存。
 - **从零训练（3 级）**：推荐单卡 40–48 GB 显存。
-- **模型下载权限**：下载 Gemma-4-E4B-it 与 Ministral-3-8B-Instruct-2512 前，需先在 Hugging Face 页面同意协议并执行 `huggingface-cli login` 登录。
+- **模型下载权限**：下载 Gemma-4-E4B-it 与 Ministral-3-8B-Instruct-2512 前，需先在 Hugging Face 页面同意协议并执行 `hf auth login` 登录。
 - **使用本地已下载的模型**：如果机器无法联网或本地已经下好模型权重，把环境变量 `PROBETOK_MODEL_PATH_QWEN35`（其他模型同理）指向本地模型目录，并在运行脚本时加上 `--local-files-only`。
 - **可选 Qwen3.5 加速**：按需安装 flash-linear-attention 与 triton，未安装时自动回退到 PyTorch。
 
@@ -58,7 +58,7 @@ for sent in out["sentences"]:
     print(f"[logit={sent['logit']:+.3f} prob={sent['prob']:.3f}] {sent['text']}")
 ```
 
-- **没有验证集时**：直接使用连续风险分（`logit` 或 `prob`，越高越像幻觉）。`generate_with_detection` 默认 `threshold=None`、`flagged=None`。
+- **没有验证集时**：直接使用连续风险分（`logit` 或未校准的 sigmoid 分数 `prob`，越高越像幻觉）。`generate_with_detection` 默认 `threshold=None`、`flagged=None`。
 - **有验证集时**：在验证集上调优阈值（如 `tune_threshold_max_f1(val_logits, val_labels)`）并传入 `threshold=thr`：
 
 ```python
@@ -130,7 +130,7 @@ probetok train --backbone ministral3 --data your_data.jsonl --variant sel --trun
 
 ### 1 级：CPU 表格（5–10 秒）
 
-传 `--label-key y_paper_v0` 可严格对齐论文数字，传 `--label-key y` 则使用修复后的默认标签：
+从归档 logit 重算核心 ProbeTok 与内部 Last-H 的 AUROC 表格，并核验 35 项论文数值。传 `--label-key y_paper_v0` 可严格对齐论文数字，传 `--label-key y` 则使用修复后的默认标签：
 
 ```bash
 python scripts/reproduce_level1_tables.py --label-key y_paper_v0 --check-paper --per-condition
@@ -139,7 +139,7 @@ python scripts/reproduce_level1_tables.py --label-key y
 
 ### 2 级：GPU 权重重打分
 
-在冻结主干上重新加载权重并校验与归档预测一致：
+在四个主干上重跑 8 个基础集 RAGTruth 权重并校验与归档预测的数值一致性：
 
 ```bash
 python scripts/reproduce_level2_score.py
@@ -160,12 +160,14 @@ python scripts/reproduce_level3_train.py \
   --out runs/ministral3_rt
 ```
 
-| 评测集合 | 从零训练平均 AUROC（默认 `y`） | 论文参考（论文原表 `y_paper_v0`） |
+| 评测集合 | 独立从零复训（默认配置） | 论文 3 种子参考 |
 | --- | :---: | :---: |
 | 基础集 8 条件（ProbeTok-sel） | 0.806 | 0.790 |
 | 扩充集 8 条件（ProbeTok-sel） | 0.836 | 0.828 |
 | 闭卷 TriviaQA 4 条件（ProbeTok-sel） | 0.870 | 0.867 |
 | 基础集 8 条件（Last-H 选层） | 0.793 | 0.787 |
+
+独立从零复训默认使用种子 58 和默认 `y` 标签，因此与论文 3 种子参考值的小幅差异同时来自随机种子波动与基础集标签修正。
 
 ### 在线等价性与延迟
 
@@ -190,4 +192,4 @@ python scripts/benchmark_latency.py --backbone ministral3 --limit 8
 - **标签版本**：默认使用的标签字段 `y` 修复了原数据集中少量标签问题，修复后效果会更好。如需严格复现论文中的原表结果，传入 `--label-key y_paper_v0`。
 - **未收录内容**：外部第三方检测器（Lettuce、MiniCheck、ReDeEP、LUMINA、TMSF、MVA、SIVR、SinkProbe、TSV）以及探索或标注脚本未纳入本仓库。
 
-**许可**：代码采用 MIT 许可（[LICENSE](LICENSE)）。[data/](data/) 下新发布的回答、划分与标注采用 CC-BY-4.0 许可，同时须遵守上游数据集与各模型许可协议。
+**许可**：代码采用 MIT 许可（[LICENSE](LICENSE)）。新发布的回答、划分、标注、权重与归档预测采用 CC-BY-4.0 许可，同时须遵守上游数据集与各模型许可协议。

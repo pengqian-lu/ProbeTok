@@ -29,7 +29,7 @@ def _cmd_score(args: argparse.Namespace) -> int:
         bundle.tokenizer,
         label_key=args.label_key,
         require_labels=False,
-        strict=False,
+        strict=args.strict,
         splits=(args.split,),
         limit_per_split=args.limit,
     )
@@ -45,14 +45,15 @@ def _cmd_score(args: argparse.Namespace) -> int:
     ys = [s["y"] for r in preds for s in r["sents"]]
     sc = [s["score"] for r in preds for s in r["sents"]]
     summary: dict[str, object] = {"n_responses": len(preds), "n_sentences": len(sc)}
-    if args.limit == 0:
+    if not args.strict:
         n_matched = sum(
             1
             for rec in load_jsonl(args.data)
             if args.split == "all" or str(rec.get("split", "test")) == args.split
         )
-        if n_matched > len(samples):
-            summary["n_skipped"] = n_matched - len(samples)
+        expected = min(n_matched, args.limit) if args.limit > 0 else n_matched
+        if expected > len(samples):
+            summary["n_skipped"] = expected - len(samples)
     if ys and all(y is not None for y in ys) and set(ys) == {0, 1}:
         summary["auroc"] = round(roc_auc(ys, sc), 6)
     print(json.dumps(summary))
@@ -164,7 +165,12 @@ def _cmd_verify_online(args: argparse.Namespace) -> int:
     prompt_ids = bundle.tokenizer(args.prompt, return_tensors="pt")["input_ids"]
     report = verify_online_equivalence(bundle, det.to(bundle.device), prompt_ids, max_new_tokens=args.max_new_tokens)
     print(json.dumps(report.__dict__, indent=2))
-    if not report.tokens_identical or not report.cache_equal_after_rollback:
+    fused_ok = (
+        report.fused_max_next_h_rel_diff <= 0.02
+        and report.fused_max_cache_rel_diff <= 0.02
+        and ((not args.strict_fused) or report.fused_tokens_identical)
+    )
+    if not report.tokens_identical or not report.cache_equal_after_rollback or not fused_ok:
         return 2
     return 0
 
@@ -186,6 +192,7 @@ def main(argv: list[str] | None = None) -> int:
     p_score.add_argument("--limit", type=int, default=0)
     p_score.add_argument("--device", default="cuda")
     p_score.add_argument("--local-files-only", action="store_true")
+    p_score.add_argument("--strict", action="store_true")
     p_score.add_argument("--out", type=Path, default=None)
 
     p_train = sub.add_parser("train", help="Train a ProbeTok detector under Recipe 6.")
@@ -235,6 +242,7 @@ def main(argv: list[str] | None = None) -> int:
     p_ver.add_argument("--max-new-tokens", type=int, default=24)
     p_ver.add_argument("--device", default="cuda")
     p_ver.add_argument("--local-files-only", action="store_true")
+    p_ver.add_argument("--strict-fused", action="store_true")
 
     args = parser.parse_args(argv)
     if args.command == "score":

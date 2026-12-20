@@ -442,3 +442,51 @@ def test_train_probetok_saves_ckpt_best(monkeypatch, tmp_path):
     assert best_p.exists() and best_p.read_bytes() == ep2_p.read_bytes()
     disk_summary = json.loads((tmp_path / "run" / "summary.json").read_text(encoding="utf-8"))
     assert disk_summary["best_checkpoint"] == "ckpt_best.pt"
+
+
+def test_train_probetok_invalid_val_saves_ckpt_last(monkeypatch, tmp_path):
+    import json
+    import probetok.train as train_mod
+    from probetok.config import TrainConfig
+
+    class _DummyRunner:
+        def __init__(self, bundle, **kw):
+            pass
+
+        def forward(self, sample, dets, train=False, sent_ids=None, on_window=None):
+            n = len(sample.sentences)
+            h = torch.zeros((n, 4), dtype=torch.float32)
+            if on_window is not None:
+                on_window([(list(range(n)), h)])
+            return SimpleNamespace(probe_h=[h])
+
+    monkeypatch.setattr(train_mod, "PackedRunner", _DummyRunner)
+    monkeypatch.setattr(train_mod, "compute_embedding_stats", lambda core: {"sigma_emb_measured": 0.1})
+    monkeypatch.setattr(train_mod, "compute_readout_stats", lambda rows, fn, n, seed, floor_frac: (torch.zeros(4), torch.ones(4), {}))
+    monkeypatch.setattr(train_mod, "score_dataset", lambda bundle, det, samples, **kw: [])
+
+    tok = _MinCharTokenizer()
+    train_s = [
+        attach_tokens({"global_index": 0, "split": "train", "prompt": "Q?", "response": "A. B.", "sentences": [{"start": 0, "end": 2, "text": "A.", "y": 0}, {"start": 3, "end": 5, "text": "B.", "y": 1}]}, tok, pin_memory=False)
+    ]
+    bundle = BackboneBundle(
+        backbone=_ToyCausalBackbone(),
+        model=torch.nn.Identity(),
+        core=torch.nn.Identity(),
+        tokenizer=tok,
+        device=torch.device("cpu"),
+        dtype=torch.float32,
+        hidden_size=4,
+        num_layers=1,
+        eos_token_ids=(0,),
+    )
+    cfg = TrainConfig(backbone="ministral3", r6_config="high-wd05", epochs=2, patience=0, warmup_steps=1, batch_sents=4, sigma_emb=0.1, device="cpu")
+    run_dir = tmp_path / "run_noval"
+    summary = train_mod.train_probetok(bundle, train_s, [], [], cfg, run_dir)
+    assert summary["best_val_epoch"] is None
+    assert summary["best_checkpoint"] == "ckpt_last.pt"
+    assert (run_dir / "ckpt_last.pt").exists()
+    assert not (run_dir / "ckpt_best.pt").exists()
+    assert (run_dir / "ckpt_last.pt").read_bytes() == (run_dir / "ckpt_epoch02.pt").read_bytes()
+    disk_summary = json.loads((run_dir / "summary.json").read_text(encoding="utf-8"))
+    assert disk_summary["best_checkpoint"] == "ckpt_last.pt"

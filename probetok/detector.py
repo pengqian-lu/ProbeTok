@@ -99,9 +99,10 @@ def load_checkpoint(
     *,
     hidden_size: int | None = None,
     map_location: str | torch.device = "cpu",
+    weights_only: bool = True,
 ) -> tuple[ProbeTokDetector, dict[str, Any]]:
     """Load a stripped release checkpoint (or raw training checkpoint) cleanly."""
-    blob = torch.load(Path(path), map_location=map_location, weights_only=False)
+    blob = torch.load(Path(path), map_location=map_location, weights_only=weights_only)
     sd = blob.get("detector") or blob.get("det") or blob
     meta = dict(blob.get("metadata") or {})
     if not meta:

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Level-2 verification: re-score released checkpoints on GPU and verify exact match
+"""Level-2 GPU re-scoring on 8 Base RAGTruth checkpoints (base_last and base_sel across
+all four backbones), verifying numerical agreement (Pearson r >= 0.9999, |delta AUROC| <= 0.0005)
 against archived predictions, sequential forward equivalence, and truncated-layer equivalence.
 """
 from __future__ import annotations

@@ -80,16 +80,26 @@ def pr_auc(labels: Sequence[int], scores: Sequence[float]) -> float:
     n_pos = sum(int(y) for y in labels)
     if n_pos == 0:
         return float("nan")
-    order = sorted(range(len(scores)), key=lambda i: (-float(scores[i]), -int(labels[i])))
+    order = sorted(range(len(scores)), key=lambda i: -float(scores[i]))
     tp = 0
     fp = 0
     ap = 0.0
-    for idx in order:
-        if int(labels[idx]) == 1:
-            tp += 1
-            ap += tp / (tp + fp)
-        else:
-            fp += 1
+    pos = 0
+    n = len(order)
+    while pos < n:
+        cur_score = float(scores[order[pos]])
+        grp_pos = 0
+        grp_neg = 0
+        while pos < n and float(scores[order[pos]]) == cur_score:
+            if int(labels[order[pos]]) == 1:
+                grp_pos += 1
+            else:
+                grp_neg += 1
+            pos += 1
+        tp += grp_pos
+        fp += grp_neg
+        if grp_pos > 0:
+            ap += grp_pos * (tp / (tp + fp))
     return ap / n_pos
 
 

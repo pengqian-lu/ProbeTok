@@ -6,6 +6,8 @@ import json
 import math
 from pathlib import Path
 
+import pytest
+
 from probetok.config import DEFAULT_SELECTED_LAYERS, LASTH_SELECTED_LAYERS, N_LAYERS
 from probetok.detector import load_checkpoint
 from probetok.lasth import select_layer_1se_delong
@@ -37,6 +39,8 @@ def test_metrics_edge_and_exact_cases():
     assert abs(auc - 0.75) < 1e-12
     ap = pr_auc(ys, sc)
     assert 0.7 <= ap <= 1.0
+    assert pr_auc([0, 1], [1, 1]) == pytest.approx(0.5)
+    assert pr_auc([0, 1, 1], [0.5, 0.5, 0.9]) == pytest.approx((1.0 + 2.0 / 3.0) / 2.0)
     thr, f1 = tune_threshold_max_f1([0.1, 0.2, 0.8, 0.9], [0, 0, 1, 1])
     assert f1 == 1.0 and 0.2 < thr <= 0.8
 
