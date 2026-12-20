@@ -55,7 +55,7 @@ prompt_ids = bundle.tokenizer(prompt_text, add_special_tokens=False, return_tens
 out = session.generate_with_detection(prompt_ids, detector, mode="fused", max_new_tokens=256)
 
 for sent in out["sentences"]:
-    print(f"[logit={sent['logit']:+.3f} score={sent['prob']:.3f}] {sent['text']}")
+    print(f"[logit={sent['logit']:+.3f} prob={sent['prob']:.3f}] {sent['text']}")
 ```
 
 - **没有验证集时**：直接使用连续风险分（`logit` 或 `prob`，越高越像幻觉）。`generate_with_detection` 默认 `threshold=None`、`flagged=None`。
@@ -67,6 +67,8 @@ from probetok.metrics import tune_threshold_max_f1
 thr, best_f1 = tune_threshold_max_f1(val_logits, val_labels)
 out = session.generate_with_detection(prompt_ids, detector, mode="fused", threshold=thr)
 ```
+
+- **解码方式**：内置在线生成循环采用贪心解码，非贪心解码尚未测试。
 
 ### 场景 B：为外部或闭源模型回答打分
 
@@ -119,6 +121,8 @@ probetok score \
 ```bash
 probetok train --backbone ministral3 --data your_data.jsonl --variant sel --truncate-layers --out runs/custom
 ```
+
+验证集最优权重会自动保存为 runs/custom/ckpt_best.pt。
 
 ## 4. 复现论文结果
 

@@ -55,7 +55,7 @@ prompt_ids = bundle.tokenizer(prompt_text, add_special_tokens=False, return_tens
 out = session.generate_with_detection(prompt_ids, detector, mode="fused", max_new_tokens=256)
 
 for sent in out["sentences"]:
-    print(f"[logit={sent['logit']:+.3f} score={sent['prob']:.3f}] {sent['text']}")
+    print(f"[logit={sent['logit']:+.3f} prob={sent['prob']:.3f}] {sent['text']}")
 ```
 
 - **Without a validation set**: Use the continuous scores (`logit` or `prob`, higher means higher hallucination risk). By default `generate_with_detection` keeps `threshold=None` and sets `flagged=None`.
@@ -67,6 +67,8 @@ from probetok.metrics import tune_threshold_max_f1
 thr, best_f1 = tune_threshold_max_f1(val_logits, val_labels)
 out = session.generate_with_detection(prompt_ids, detector, mode="fused", threshold=thr)
 ```
+
+- **Decoding**: The built-in online loop uses greedy decoding, and non-greedy sampling has not been tested.
 
 ### Scenario B: Scoring External or Closed-Source Responses
 
@@ -119,6 +121,8 @@ Here `start` and `end` are character offsets in `response`, and `y` is 1 for hal
 ```bash
 probetok train --backbone ministral3 --data your_data.jsonl --variant sel --truncate-layers --out runs/custom
 ```
+
+The best validation checkpoint is saved automatically to runs/custom/ckpt_best.pt.
 
 ## 4. Reproducing Paper Results
 

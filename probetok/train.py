@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import math
 import random
+import shutil
 from pathlib import Path
 from typing import Any, Sequence
 
@@ -218,6 +219,8 @@ def score_response(
     truncate_readout: bool = True,
 ) -> dict[str, Any]:
     """Score an unlabeled prompt/response pair by auto-splitting sentences."""
+    if not str(response).strip():
+        return {"prompt": str(prompt), "response": str(response), "sentences": []}
     sample = attach_tokens(
         {"global_index": 0, "split": "test", "prompt": str(prompt), "response": str(response)},
         bundle.tokenizer,
@@ -464,10 +467,15 @@ def train_probetok(
         if cfg.patience > 0 and stale >= cfg.patience:
             break
 
+    best_ep = best_epoch or 1
+    best_ckpt_name = "ckpt_best.pt"
+    shutil.copyfile(out / f"ckpt_epoch{best_ep:02d}.pt", out / best_ckpt_name)
+
     summary = {
-        "best_val_epoch": best_epoch or 1,
+        "best_val_epoch": best_ep,
         "best_val_auc": best_val_auc,
-        "test_auc": next((h["test_auc"] for h in history if h["epoch"] == (best_epoch or 1)), float("nan")),
+        "best_checkpoint": best_ckpt_name,
+        "test_auc": next((h["test_auc"] for h in history if h["epoch"] == best_ep), float("nan")),
         "sigma_emb_measured": float(emb_stats["sigma_emb_measured"]),
         "sigma_emb_used": sigma_emb_used,
         "sigma_emb_paper_ref": EMB_STD.get(cfg.backbone),

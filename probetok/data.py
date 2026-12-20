@@ -142,15 +142,30 @@ def attach_tokens(
 ) -> ResponseSample | None:
     """Tokenize one dataset record and align every sentence span to its token indices."""
     gi = int(record.get("global_index", default_global_index))
-    try:
-        enc = encode_prompt_response(tokenizer, str(record["prompt"]), str(record["response"]))
-    except Exception as exc:
+    resp_text = str(record["response"])
+    auto_split = (not require_labels) and (not record.get("sentences"))
+    if auto_split and not resp_text.strip():
         if strict:
-            raise RuntimeError(f"Failed encoding global_index={gi}: {exc}") from exc
+            raise RuntimeError(f"Empty response for gi={gi}")
         return None
+    try:
+        enc = encode_prompt_response(tokenizer, str(record["prompt"]), resp_text)
+    except Exception as exc:
+        if auto_split and "strict prefix" in str(exc) and resp_text.lstrip() != resp_text and resp_text.lstrip():
+            resp_text = resp_text.lstrip()
+            try:
+                enc = encode_prompt_response(tokenizer, str(record["prompt"]), resp_text)
+            except Exception as exc2:
+                if strict:
+                    raise RuntimeError(f"Failed encoding global_index={gi}: {exc2}") from exc2
+                return None
+        else:
+            if strict:
+                raise RuntimeError(f"Failed encoding global_index={gi}: {exc}") from exc
+            return None
 
-    if not require_labels and not record.get("sentences"):
-        raw_sents = split_sentences(str(record["response"]))
+    if auto_split:
+        raw_sents = split_sentences(resp_text)
     else:
         raw_sents = record["sentences"]
 
@@ -199,7 +214,7 @@ def attach_tokens(
         global_index=gi,
         split=str(record.get("split", "test")),
         prompt=str(record["prompt"]),
-        response=str(record["response"]),
+        response=resp_text,
         input_ids=enc["input_ids"],
         ids_cpu=ids_cpu,
         n_prompt=enc["n_prompt"],

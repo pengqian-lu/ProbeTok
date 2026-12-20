@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .backbones import get_backbone
 from .config import BACKBONES, DEFAULT_R6_CONFIG, DEFAULT_SELECTED_LAYERS, LASTH_SELECTED_LAYERS, N_LAYERS, TrainConfig
-from .data import prepare_splits, save_jsonl
+from .data import load_jsonl, prepare_splits, save_jsonl
 from .detector import load_checkpoint
 from .lasth import LASTH_MODES, extract_lasth_features, scan_lasth_layers, train_lasth_head
 from .metrics import roc_auc
@@ -29,6 +29,7 @@ def _cmd_score(args: argparse.Namespace) -> int:
         bundle.tokenizer,
         label_key=args.label_key,
         require_labels=False,
+        strict=False,
         splits=(args.split,),
         limit_per_split=args.limit,
     )
@@ -44,6 +45,14 @@ def _cmd_score(args: argparse.Namespace) -> int:
     ys = [s["y"] for r in preds for s in r["sents"]]
     sc = [s["score"] for r in preds for s in r["sents"]]
     summary: dict[str, object] = {"n_responses": len(preds), "n_sentences": len(sc)}
+    if args.limit == 0:
+        n_matched = sum(
+            1
+            for rec in load_jsonl(args.data)
+            if args.split == "all" or str(rec.get("split", "test")) == args.split
+        )
+        if n_matched > len(samples):
+            summary["n_skipped"] = n_matched - len(samples)
     if ys and all(y is not None for y in ys) and set(ys) == {0, 1}:
         summary["auroc"] = round(roc_auc(ys, sc), 6)
     print(json.dumps(summary))
@@ -83,7 +92,7 @@ def _cmd_train(args: argparse.Namespace) -> int:
         limit_per_split=args.limit,
     )
     summary = train_probetok(bundle, splits["train"], splits["val"], splits["test"], cfg, args.out)
-    print(json.dumps({"best_val_epoch": summary["best_val_epoch"], "val_auc": summary["best_val_auc"], "test_auc": summary["test_auc"]}, indent=2))
+    print(json.dumps({"best_val_epoch": summary["best_val_epoch"], "best_checkpoint": summary["best_checkpoint"], "val_auc": summary["best_val_auc"], "test_auc": summary["test_auc"]}, indent=2))
     return 0
 
 

@@ -329,3 +329,116 @@ def test_score_response_unlabeled_returns_expected_keys(monkeypatch):
         assert sent["sent_index"] == idx
         assert sent["logit"] == pytest.approx(float(idx + 1))
     assert [s["text"] for s in out["sentences"]] == ["One.", "Two."]
+
+
+def test_score_response_empty_returns_empty_sentences():
+    bundle = BackboneBundle(
+        backbone=_ToyCausalBackbone(),
+        model=torch.nn.Identity(),
+        core=torch.nn.Identity(),
+        tokenizer=_MinCharTokenizer(),
+        device=torch.device("cpu"),
+        dtype=torch.float32,
+        hidden_size=4,
+        num_layers=1,
+        eos_token_ids=(0,),
+    )
+    det = ProbeTokDetector(hidden_size=4, sigma_emb=0.1, k=1)
+    out = score_response(bundle, det, "Q?", "   \n  ")
+    assert out == {"prompt": "Q?", "response": "   \n  ", "sentences": []}
+
+
+def test_unlabeled_leading_whitespace_prefix_recovery_and_skip_empty(tmp_path):
+    class _StrictLeadTok:
+        def apply_chat_template(self, msgs, tokenize=False, add_generation_prompt=False):
+            return msgs[0]["content"] + "\n"
+
+        def __call__(self, text, add_special_tokens=False, return_offsets_mapping=True, return_tensors=None):
+            # Simulate a tokenizer that merges trailing "\n" with a leading "\n" in response.
+            if "\n\n" in text:
+                ids = [99] + [1 + (ord(c) % 60) for c in text]
+            else:
+                ids = [1 + (ord(c) % 60) for c in text]
+            return {"input_ids": ids, "offset_mapping": [(i, i + 1) for i in range(len(text))]}
+
+    p = tmp_path / "batch.jsonl"
+    p.write_text(
+        '{"prompt": "Q1?", "response": "   "}\n'
+        '{"prompt": "Q2?", "response": "\\nFirst. Second."}\n',
+        encoding="utf-8",
+    )
+    got = prepare_splits(p, _StrictLeadTok(), require_labels=False, strict=False, splits=("all",))
+    assert len(got["all"]) == 1
+    rec = got["all"][0]
+    assert rec.response == "First. Second."
+    assert [s.text for s in rec.sentences] == ["First.", "Second."]
+    assert all(s.label == -1 for s in rec.sentences)
+
+
+def test_train_probetok_saves_ckpt_best(monkeypatch, tmp_path):
+    import json
+    import probetok.train as train_mod
+    from probetok.config import TrainConfig
+
+    class _DummyRunner:
+        def __init__(self, bundle, **kw):
+            pass
+
+        def forward(self, sample, dets, train=False, sent_ids=None, on_window=None):
+            n = len(sample.sentences)
+            h = torch.zeros((n, 4), dtype=torch.float32)
+            if on_window is not None:
+                on_window([(list(range(n)), h)])
+            return SimpleNamespace(probe_h=[h])
+
+    eval_calls = {"n": 0}
+
+    def _fake_score_dataset(bundle, det, samples, **kw):
+        eval_calls["n"] += 1
+        # Epoch 1 val gets 0.50; epoch 2 val gets 1.00; test calls don't matter.
+        ep = (eval_calls["n"] + 1) // 2
+        is_val = (eval_calls["n"] % 2 == 1)
+        out = []
+        for samp in samples:
+            sents = []
+            for s in samp.sentences:
+                sc = (0.9 if s.label == 1 else 0.1) if (is_val and ep == 2) else 0.5
+                sents.append({"sent_index": s.sent_index, "text": s.text, "y": s.label, "logit": sc, "score": sc})
+            out.append({"global_index": samp.global_index, "split": samp.split, "sents": sents})
+        return out
+
+    monkeypatch.setattr(train_mod, "PackedRunner", _DummyRunner)
+    monkeypatch.setattr(train_mod, "compute_embedding_stats", lambda core: {"sigma_emb_measured": 0.1})
+    monkeypatch.setattr(train_mod, "compute_readout_stats", lambda rows, fn, n, seed, floor_frac: (torch.zeros(4), torch.ones(4), {}))
+    monkeypatch.setattr(train_mod, "score_dataset", _fake_score_dataset)
+
+    tok = _MinCharTokenizer()
+    train_s = [
+        attach_tokens({"global_index": 0, "split": "train", "prompt": "Q?", "response": "A. B.", "sentences": [{"start": 0, "end": 2, "text": "A.", "y": 0}, {"start": 3, "end": 5, "text": "B.", "y": 1}]}, tok, pin_memory=False)
+    ]
+    val_s = [
+        attach_tokens({"global_index": 1, "split": "val", "prompt": "Q?", "response": "C. D.", "sentences": [{"start": 0, "end": 2, "text": "C.", "y": 0}, {"start": 3, "end": 5, "text": "D.", "y": 1}]}, tok, pin_memory=False)
+    ]
+    test_s = [
+        attach_tokens({"global_index": 2, "split": "test", "prompt": "Q?", "response": "E. F.", "sentences": [{"start": 0, "end": 2, "text": "E.", "y": 0}, {"start": 3, "end": 5, "text": "F.", "y": 1}]}, tok, pin_memory=False)
+    ]
+    bundle = BackboneBundle(
+        backbone=_ToyCausalBackbone(),
+        model=torch.nn.Identity(),
+        core=torch.nn.Identity(),
+        tokenizer=tok,
+        device=torch.device("cpu"),
+        dtype=torch.float32,
+        hidden_size=4,
+        num_layers=1,
+        eos_token_ids=(0,),
+    )
+    cfg = TrainConfig(backbone="ministral3", r6_config="high-wd05", epochs=2, patience=0, warmup_steps=1, batch_sents=4, sigma_emb=0.1, device="cpu")
+    summary = train_mod.train_probetok(bundle, train_s, val_s, test_s, cfg, tmp_path / "run")
+    assert summary["best_val_epoch"] == 2
+    assert summary["best_checkpoint"] == "ckpt_best.pt"
+    best_p = tmp_path / "run" / "ckpt_best.pt"
+    ep2_p = tmp_path / "run" / "ckpt_epoch02.pt"
+    assert best_p.exists() and best_p.read_bytes() == ep2_p.read_bytes()
+    disk_summary = json.loads((tmp_path / "run" / "summary.json").read_text(encoding="utf-8"))
+    assert disk_summary["best_checkpoint"] == "ckpt_best.pt"
