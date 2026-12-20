@@ -1,6 +1,6 @@
 # ProbeTok Benchmark Dataset (ICLR 2027)
 
-This directory holds the bundled benchmark dataset for the ICLR 2027 paper **ProbeTok: Real-Time Hallucination Detection in RAG with One Shared Probe Token** ([GitHub](https://github.com/RocStone/ProbeTok)).
+This directory holds the bundled benchmark dataset for the ICLR 2027 paper **ProbeTok: Real-Time Hallucination Detection in RAG with One Shared Probe Token** ([GitHub](https://github.com/pengqian-lu/ProbeTok)).
 
 For the RAG benchmarks (base and expanded RAGTruth), sentence annotations follow the strict evidence-grounding protocol where a sentence is labeled unsupported (`y` set to 1) whenever it contains any claim not supported by the retrieved documents, and supported (`y` set to 0) otherwise. For closed-book TriviaQA, the generator answers without retrieved documents, and reference documents are provided only to the LLM annotator for grounding checks.
 

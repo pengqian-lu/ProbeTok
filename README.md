@@ -17,7 +17,7 @@ Most RAG hallucination detectors either wait for the full response before checki
 All code, checkpoints, archived predictions, and benchmark datasets are bundled in this single repository, so cloning once gives you everything needed to run verification or inference.
 
 ```bash
-git clone https://github.com/RocStone/ProbeTok.git
+git clone https://github.com/pengqian-lu/ProbeTok.git
 cd ProbeTok
 bash setup.sh
 ```
@@ -68,10 +68,8 @@ for sent in out["sentences"]:
 ```
 
 **Interpreting scores and choosing a threshold**:
-- Higher `logit` and `prob` values indicate a higher risk that the sentence is unsupported by the retrieved documents.
-- Because ProbeTok is trained with class-balanced `pos_weight = n_neg / n_pos`, `logit` (and `prob = sigmoid(logit)`) is an uncalibrated ranking score rather than a calibrated probability.
-- Do not assume 0.0 is an optimal cutoff across domains or hallucination rates. For instance, on released ProbeTok-sel predictions, the max-F1 logit cutoff lies around +0.18 on RAGTruth versus +1.62 on lower-prevalence TRIVIA+.
-- By default, `generate_with_detection` keeps `threshold=None` and sets `flagged=None`. For binary flagging or stopping in production, tune a cutoff on your own validation set and pass it explicitly:
+- **Without a validation set (scoring ad-hoc or external responses)**: use the continuous risk scores (`logit` or `prob`, higher means higher hallucination risk) without a hard yes/no cutoff, since no fixed threshold generalizes across unseen domains or risk tolerances (the paper evaluates threshold-free AUROC). By default `generate_with_detection` keeps `threshold=None` and sets `flagged=None`.
+- **With a validation set for binary flagging**: tune a cutoff on your validation set (for example via `tune_threshold_max_f1(val_logits, val_labels)`) and pass `threshold=thr` to `generate_with_detection`.
 
 ```python
 from probetok.metrics import tune_threshold_max_f1
