@@ -21,12 +21,12 @@ cd ProbeTok
 bash setup.sh
 ```
 
-- **Environment**: Tested on Python 3.10, CUDA 12.4, PyTorch 2.5+, and Transformers 5.6+. Pass `--skip-torch` to [setup.sh](setup.sh) if PyTorch is already installed.
+- **Environment**: Tested on Python 3.10, CUDA 12.4, PyTorch 2.5+, and Transformers 5.6+. If PyTorch is already installed, run `bash setup.sh --skip-torch` to avoid reinstalling it.
 - **CPU table check (Level 1)**: CPU only, ~5–10 seconds.
 - **Inference and re-scoring (Level 2)**: One GPU with >= 24 GB VRAM.
 - **From-scratch training (Level 3)**: One 40–48 GB GPU recommended.
-- **Gated weights**: Gemma-4-E4B-it and Ministral-3-8B-Instruct-2512 require accepting their Hugging Face license and running `huggingface-cli login`.
-- **Offline clusters**: Pass `--local-files-only` and set `PROBETOK_MODEL_PATH_<BACKBONE>` (e.g., `PROBETOK_MODEL_PATH_QWEN35`) to a local model path.
+- **Model download access**: Gemma-4-E4B-it and Ministral-3-8B-Instruct-2512 require accepting their license on Hugging Face and logging in with `huggingface-cli login`.
+- **Using local models**: If your machine has no internet access or you already downloaded the model weights locally, set `PROBETOK_MODEL_PATH_QWEN35` (or the corresponding variable for other models) to your local model folder and pass `--local-files-only`.
 - **Optional Qwen3.5 speedup**: Install flash-linear-attention and triton if desired, otherwise ProbeTok falls back automatically to PyTorch.
 
 ## 3. Quickstart
@@ -108,7 +108,7 @@ All scripts default to the bundled [data/](data/) directory, so `--data-dir` is 
 
 ### Level 1: CPU Tables (5–10 s)
 
-Pass `--label-key y_paper_v0` to match published numbers exactly, or `--label-key y` for the cleaned labels:
+Pass `--label-key y_paper_v0` to match published numbers exactly, or `--label-key y` for the fixed default labels:
 
 ```bash
 python scripts/reproduce_level1_tables.py --label-key y_paper_v0 --check-paper --per-condition
@@ -138,7 +138,7 @@ python scripts/reproduce_level3_train.py \
   --out runs/ministral3_rt
 ```
 
-| Evaluation Set | From-Scratch Mean AUROC (cleaned `y`) | Paper Reference (V0 labels) |
+| Evaluation Set | From-Scratch Mean AUROC (default `y`) | Paper Reference (paper `y_paper_v0`) |
 | --- | :---: | :---: |
 | Base 8 conditions (ProbeTok-sel) | 0.806 | 0.790 |
 | Expanded 8 conditions (ProbeTok-sel) | 0.836 | 0.828 |
@@ -157,7 +157,7 @@ python scripts/benchmark_latency.py --backbone ministral3 --limit 8
 
 ## 5. Layout, Notes, and License
 
-- **probetok**: Core package (four backbone loaders, packed training, masked fused online decoding, cache rollback, sentence splitter, label projection, Last-H controls).
+- **probetok**: Core package (four LLM backbones, training, real-time online detection with cache rollback, sentence splitter, and Last-H controls).
 - **data**: Bundled datasets (Base RAGTruth/TRIVIA+, Expanded RAGTruth, closed-book TriviaQA, GPT-6 Astra blind test labels, human audit) with [data/README.md](data/README.md) and [data/SHA256SUMS](data/SHA256SUMS).
 - **checkpoints**: 96 checkpoints across Base, Expanded, and Closed-Book settings ([checkpoints/MANIFEST.json](checkpoints/MANIFEST.json)).
 - **predictions**: 588 gzipped sentence-level logit archives ([predictions/MANIFEST.json](predictions/MANIFEST.json)).
@@ -165,7 +165,7 @@ python scripts/benchmark_latency.py --backbone ministral3 --limit 8
 - **tests**: CPU unit tests including SHA-256 checks for all weights, predictions, and data (`pytest tests/`).
 
 **Notes**:
-- **Label versions**: Default `y` fixes 455 boundary-projection artifacts. Pass `--label-key y_paper_v0` to reproduce published paper tables exactly.
+- **Label versions**: The default label field `y` fixes a small number of labeling issues in the original dataset, which slightly improves performance. To reproduce the exact numbers reported in the paper, pass `--label-key y_paper_v0`.
 - **Not included**: External third-party detectors (Lettuce, MiniCheck, ReDeEP, LUMINA, TMSF, MVA, SIVR, SinkProbe, TSV) and exploratory or annotation scripts are omitted.
 
 **License**: Code is released under MIT ([LICENSE](LICENSE)). Newly released responses, splits, and annotations under [data/](data/) are released under CC-BY-4.0, subject to upstream dataset and model licenses.

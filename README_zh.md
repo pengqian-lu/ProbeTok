@@ -21,12 +21,12 @@ cd ProbeTok
 bash setup.sh
 ```
 
-- **环境**：已在 Python 3.10、CUDA 12.4、PyTorch 2.5+ 与 Transformers 5.6+ 下测试。已有 PyTorch 时可向 [setup.sh](setup.sh) 传 `--skip-torch`。
+- **环境**：已在 Python 3.10、CUDA 12.4、PyTorch 2.5+ 与 Transformers 5.6+ 下测试。如果环境里已经装过 PyTorch，改跑 `bash setup.sh --skip-torch`，避免重复安装。
 - **CPU 表格核验（1 级）**：仅需 CPU，约 5–10 秒。
 - **推理与重打分（2 级）**：单卡 >= 24 GB 显存。
 - **从零训练（3 级）**：推荐单卡 40–48 GB 显存。
-- **受限权重**：Gemma-4-E4B-it 与 Ministral-3-8B-Instruct-2512 需先在 Hugging Face 同意协议并运行 `huggingface-cli login`。
-- **离线集群**：加 `--local-files-only`，并设置 `PROBETOK_MODEL_PATH_<BACKBONE>`（如 `PROBETOK_MODEL_PATH_QWEN35`）指向本地模型路径。
+- **模型下载权限**：下载 Gemma-4-E4B-it 与 Ministral-3-8B-Instruct-2512 前，需先在 Hugging Face 页面同意协议并执行 `huggingface-cli login` 登录。
+- **使用本地已下载的模型**：如果机器无法联网或本地已经下好模型权重，把环境变量 `PROBETOK_MODEL_PATH_QWEN35`（其他模型同理）指向本地模型目录，并在运行脚本时加上 `--local-files-only`。
 - **可选 Qwen3.5 加速**：按需安装 flash-linear-attention 与 triton，未安装时自动回退到 PyTorch。
 
 ## 3. 快速上手
@@ -108,7 +108,7 @@ probetok train --backbone ministral3 --data your_data.jsonl --variant sel --trun
 
 ### 1 级：CPU 表格（5–10 秒）
 
-传 `--label-key y_paper_v0` 可严格对齐论文数字，传 `--label-key y` 则使用清洗标签：
+传 `--label-key y_paper_v0` 可严格对齐论文数字，传 `--label-key y` 则使用修复后的默认标签：
 
 ```bash
 python scripts/reproduce_level1_tables.py --label-key y_paper_v0 --check-paper --per-condition
@@ -138,7 +138,7 @@ python scripts/reproduce_level3_train.py \
   --out runs/ministral3_rt
 ```
 
-| 评测集合 | 从零训练平均 AUROC（清洗 `y`） | 论文参考（V0 标签） |
+| 评测集合 | 从零训练平均 AUROC（默认 `y`） | 论文参考（论文原表 `y_paper_v0`） |
 | --- | :---: | :---: |
 | 基础集 8 条件（ProbeTok-sel） | 0.806 | 0.790 |
 | 扩充集 8 条件（ProbeTok-sel） | 0.836 | 0.828 |
@@ -157,7 +157,7 @@ python scripts/benchmark_latency.py --backbone ministral3 --limit 8
 
 ## 5. 目录、说明与许可
 
-- **probetok**：核心包（四个主干加载器、打包训练、掩码并入在线解码、缓存回滚、分句器、标签投影、Last-H 对照）。
+- **probetok**：核心包（四个主干模型适配、训练、带缓存回滚的实时在线检测、分句器与 Last-H 对照）。
 - **data**：打包数据集（基础 RAGTruth/TRIVIA+、扩充 RAGTruth、闭卷 TriviaQA、GPT-6 Astra 盲评测试标签、人工审核），见 [data/README.md](data/README.md) 与 [data/SHA256SUMS](data/SHA256SUMS)。
 - **checkpoints**：96 个权重文件，覆盖基础集、扩充集与闭卷设定（[checkpoints/MANIFEST.json](checkpoints/MANIFEST.json)）。
 - **predictions**：588 个 gzip 压缩句级 logit 归档（[predictions/MANIFEST.json](predictions/MANIFEST.json)）。
@@ -165,7 +165,7 @@ python scripts/benchmark_latency.py --backbone ministral3 --limit 8
 - **tests**：CPU 单元测试，含全部权重、预测与数据的 SHA-256 校验（`pytest tests/`）。
 
 **说明**：
-- **标签版本**：默认 `y` 修正了 455 处边界投影伪影。传 `--label-key y_paper_v0` 可严格复现论文原表。
+- **标签版本**：默认使用的标签字段 `y` 修复了原数据集中少量标签问题，修复后效果会更好。如需严格复现论文中的原表结果，传入 `--label-key y_paper_v0`。
 - **未收录内容**：外部第三方检测器（Lettuce、MiniCheck、ReDeEP、LUMINA、TMSF、MVA、SIVR、SinkProbe、TSV）以及探索或标注脚本未纳入本仓库。
 
 **许可**：代码采用 MIT 许可（[LICENSE](LICENSE)）。[data/](data/) 下新发布的回答、划分与标注采用 CC-BY-4.0 许可，同时须遵守上游数据集与各模型许可协议。
