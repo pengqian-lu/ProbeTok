@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probetok"
+version = "1.0.0"
+description = "ProbeTok: Real-Time Hallucination Detection in RAG with One Shared Probe Token (ICLR 2027)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Pengqian Lu"},
+    {name = "Jie Lu"},
+    {name = "Anjin Liu"},
+]
+dependencies = [
+    "torch>=2.5.0",
+    "transformers>=5.6.0",
+    "safetensors>=0.7.0",
+    "huggingface-hub>=1.0.0",
+    "accelerate>=1.0.0",
+    "numpy>=2.0.0",
+]
+
+[project.optional-dependencies]
+qwen = [
+    "flash-linear-attention>=0.2.2",
+    "triton>=3.1.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+probetok = "probetok.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["probetok*"]

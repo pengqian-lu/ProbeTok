@@ -1,0 +1,10 @@
+{
+  "n": 71,
+  "n_unsupported": 43,
+  "agree_initial": 57,
+  "n_disagreements": 14,
+  "accepted_after_evidence": 12,
+  "reviewer_kept": 2,
+  "agree_final": 69,
+  "agreement_final": 0.972
+}

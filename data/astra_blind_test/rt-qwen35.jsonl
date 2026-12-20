@@ -1,0 +1,445 @@
+{"case_id": "rt-qwen35", "global_index": 2515, "paper_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2516, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2517, "paper_v0": [0, 0, 1], "sol_v1_clean": [0, 0, 1], "astra_blind": [0, 0, 1], "astra_blind_v0": [0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2518, "paper_v0": [0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2519, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2520, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2521, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2522, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2523, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2524, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2526, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2527, "paper_v0": [0, 1, 1, 1, 0, 0], "sol_v1_clean": [0, 1, 1, 1, 0, 0], "astra_blind": [0, 1, 1, 0, 0, 0], "astra_blind_v0": [0, 1, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2528, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2529, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2530, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2531, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2532, "paper_v0": [0, 1, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 1, 0], "astra_blind": [0, 1, 0, 1, 0], "astra_blind_v0": [0, 1, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2533, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2534, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2535, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2536, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2537, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2538, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2539, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2540, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 1, 1, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 1, 1, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2541, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2542, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2543, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2544, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2546, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2547, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2548, "paper_v0": [0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2549, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2550, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2551, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2552, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2553, "paper_v0": [0, 1, 0, 1, 0, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 1, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2554, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2555, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2556, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2557, "paper_v0": [0, 1, 1, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 1, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2558, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2559, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2560, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2561, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2562, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2563, "paper_v0": [0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2564, "paper_v0": [1, 0, 0, 0, 1, 0], "sol_v1_clean": [1, 0, 0, 0, 1, 0], "astra_blind": [1, 0, 0, 0, 1, 0], "astra_blind_v0": [1, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2565, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2566, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2567, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2568, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2569, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2570, "paper_v0": [0, 0, 0, 1, 0, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 1, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2571, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2572, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2573, "paper_v0": [0, 0, 1, 1, 1, 0, 1, 1], "sol_v1_clean": [0, 0, 1, 1, 1, 0, 1, 1], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2574, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2575, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2576, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2577, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2578, "paper_v0": [0, 1, 0, 1], "sol_v1_clean": [0, 1, 0, 1], "astra_blind": [0, 1, 0, 1], "astra_blind_v0": [0, 1, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2579, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2580, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2582, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2583, "paper_v0": [0, 1, 1], "sol_v1_clean": [0, 1, 1], "astra_blind": [0, 1, 0], "astra_blind_v0": [0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2584, "paper_v0": [0, 1, 1, 0, 0], "sol_v1_clean": [0, 1, 1, 0, 0], "astra_blind": [0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2585, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2586, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2587, "paper_v0": [0, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0], "astra_blind": [0, 1, 0, 0], "astra_blind_v0": [0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2588, "paper_v0": [0, 0, 0, 0, 1, 1, 1, 1], "sol_v1_clean": [0, 0, 0, 0, 1, 1, 1, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2589, "paper_v0": [0, 1, 0, 0, 1, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 1, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2590, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2591, "paper_v0": [1, 1, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [1, 1, 0, 0, 0, 0, 1, 0], "astra_blind": [1, 1, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [1, 1, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2592, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2593, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2594, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2595, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2596, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2597, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2598, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2599, "paper_v0": [0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2600, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2601, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2602, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2603, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2604, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2605, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2606, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2607, "paper_v0": [0, 1, 0, 1, 0, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 1, 0, 0, 1, 0], "astra_blind": [1, 1, 1, 1, 0, 0, 1, 0], "astra_blind_v0": [1, 1, 1, 1, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2608, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2609, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2610, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 1, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [1, 1, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2611, "paper_v0": [0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2612, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2613, "paper_v0": [0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0], "astra_blind": [0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2614, "paper_v0": [0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0], "astra_blind": [0, 1, 1, 0, 0], "astra_blind_v0": [0, 1, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2615, "paper_v0": [0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2616, "paper_v0": [0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2617, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2618, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2619, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2620, "paper_v0": [0, 0, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 1, 1], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2621, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2622, "paper_v0": [1, 1, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [1, 1, 0, 1, 0, 0, 0, 0], "astra_blind": [1, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2623, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2624, "paper_v0": [0, 0, 0, 1, 1, 0], "sol_v1_clean": [0, 0, 0, 1, 1, 0], "astra_blind": [0, 0, 0, 1, 1, 0], "astra_blind_v0": [0, 0, 0, 1, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2625, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2626, "paper_v0": [0, 1, 1, 0], "sol_v1_clean": [0, 1, 1, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2627, "paper_v0": [1, 0, 0], "sol_v1_clean": [1, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2628, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2629, "paper_v0": [1, 1, 0, 0, 0, 0], "sol_v1_clean": [1, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2630, "paper_v0": [0, 0, 1, 0], "sol_v1_clean": [0, 0, 1, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2631, "paper_v0": [0, 0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2632, "paper_v0": [1, 0], "sol_v1_clean": [1, 0], "astra_blind": [1, 0], "astra_blind_v0": [1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2633, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2634, "paper_v0": [0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 1], "astra_blind": [0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2635, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2636, "paper_v0": [0, 0, 0, 0, 1, 1, 1, 1], "sol_v1_clean": [0, 0, 0, 0, 1, 1, 1, 1], "astra_blind": [0, 0, 0, 0, 0, 1, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2637, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2638, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2639, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2640, "paper_v0": [0, 1, 0], "sol_v1_clean": [0, 1, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2641, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2642, "paper_v0": [0, 1, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2643, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2644, "paper_v0": [0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 1, 0, 0, 1], "astra_blind_v0": [0, 0, 1, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2645, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2646, "paper_v0": [0, 1, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2647, "paper_v0": [0, 0, 1, 0, 0, 1, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 0, 1, 0, 1], "astra_blind": [0, 0, 1, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2648, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2649, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2650, "paper_v0": [0, 1, 0], "sol_v1_clean": [0, 1, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2651, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2652, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2653, "paper_v0": [0, 0, 0, 1, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2654, "paper_v0": [0, 1, 1, 0, 1, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 1, 0, 1, 0, 1, 0, 0, 0], "astra_blind": [0, 1, 1, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 1, 1, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2655, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2656, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2657, "paper_v0": [0, 0, 1, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 1], "astra_blind": [0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2658, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2659, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2660, "paper_v0": [0, 1, 1, 1, 0, 1], "sol_v1_clean": [0, 1, 1, 1, 0, 1], "astra_blind": [0, 1, 1, 1, 0, 0], "astra_blind_v0": [0, 1, 1, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2661, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2662, "paper_v0": [0, 0, 0, 1, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 1, 1, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 1, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2663, "paper_v0": [1, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 1, 0, 1, 1, 1, 0, 1, 0], "astra_blind_v0": [1, 1, 0, 1, 1, 1, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2664, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2665, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2666, "paper_v0": [0, 0, 0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2667, "paper_v0": [0, 0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2668, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2669, "paper_v0": [0, 1, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 1, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2670, "paper_v0": [0, 1], "sol_v1_clean": [0, 1], "astra_blind": [0, 1], "astra_blind_v0": [0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2671, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2672, "paper_v0": [0, 0, 0, 0, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 1], "astra_blind": [0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2673, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2674, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2675, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2676, "paper_v0": [0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2677, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2678, "paper_v0": [1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2679, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2680, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2681, "paper_v0": [0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 1], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2682, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2683, "paper_v0": [0, 0, 0, 0, 1, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2684, "paper_v0": [0, 1, 0, 0, 1], "sol_v1_clean": [0, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2685, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2686, "paper_v0": [0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2687, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2688, "paper_v0": [0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2689, "paper_v0": [1, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0], "astra_blind": [1, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2690, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2691, "paper_v0": [0, 0, 1], "sol_v1_clean": [0, 0, 1], "astra_blind": [0, 0, 1], "astra_blind_v0": [0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2692, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2693, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2694, "paper_v0": [0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2695, "paper_v0": [0, 0, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 0, 1], "astra_blind": [0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2696, "paper_v0": [0, 0, 1, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 1, 0, 0, 0], "astra_blind": [0, 0, 1, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2697, "paper_v0": [0, 0, 1, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2698, "paper_v0": [0, 0, 0, 0, 0, 0, 1, 1, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 1, 1, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 1, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 1, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2699, "paper_v0": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2700, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2701, "paper_v0": [0, 0, 0, 0, 1, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2702, "paper_v0": [0, 0, 0, 1, 1, 0], "sol_v1_clean": [0, 0, 0, 1, 1, 0], "astra_blind": [0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2703, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2704, "paper_v0": [0, 1, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 1, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 1, 1, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2705, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2706, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2707, "paper_v0": [0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2708, "paper_v0": [0, 0, 0, 1, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2709, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2710, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2711, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2712, "paper_v0": [1, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2713, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2714, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2715, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2716, "paper_v0": [0, 0, 1, 1], "sol_v1_clean": [0, 0, 1, 1], "astra_blind": [0, 0, 1, 1], "astra_blind_v0": [0, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2717, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2718, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2719, "paper_v0": [1, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2720, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2721, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2722, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2723, "paper_v0": [0, 0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2724, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2725, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2726, "paper_v0": [0, 0, 1], "sol_v1_clean": [0, 0, 1], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2727, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2728, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2729, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2730, "paper_v0": [0, 0, 0, 1, 1, 0, 1], "sol_v1_clean": [0, 0, 0, 1, 1, 0, 1], "astra_blind": [0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2731, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2732, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2733, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2734, "paper_v0": [0, 0, 0, 1, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2735, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2736, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2737, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2738, "paper_v0": [0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0], "astra_blind": [0, 0, 1, 0, 1], "astra_blind_v0": [0, 0, 1, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2739, "paper_v0": [0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2740, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2741, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [1, 1, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [1, 1, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2742, "paper_v0": [0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2743, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2744, "paper_v0": [0, 0, 0, 1, 0, 1, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 1, 0, 1, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2745, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2746, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2747, "paper_v0": [0, 1], "sol_v1_clean": [0, 1], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2748, "paper_v0": [0, 1, 0, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 1, 0, 0], "astra_blind": [0, 1, 0, 1, 0, 0], "astra_blind_v0": [0, 1, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2749, "paper_v0": [1, 1, 0, 0, 0, 0], "sol_v1_clean": [1, 1, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2750, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2751, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2752, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2753, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2754, "paper_v0": [0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2755, "paper_v0": [0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2756, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2757, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2758, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2759, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2760, "paper_v0": [0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 1], "astra_blind": [0, 1, 0, 0, 1], "astra_blind_v0": [0, 1, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2761, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2762, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2763, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2764, "paper_v0": [0, 1, 0, 0, 1, 0, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 1, 0, 1, 0, 0], "astra_blind": [0, 1, 0, 0, 1, 0, 1, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 1, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2765, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2766, "paper_v0": [0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2767, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 1], "astra_blind_v0": [0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2768, "paper_v0": [0, 0, 1, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 1], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2769, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2770, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2771, "paper_v0": [0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2772, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2773, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2774, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2775, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2776, "paper_v0": [1, 1, 1, 0, 0, 0, 1], "sol_v1_clean": [1, 1, 1, 0, 0, 0, 1], "astra_blind": [1, 1, 1, 0, 0, 0, 1], "astra_blind_v0": [1, 1, 1, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2777, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2778, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2779, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2780, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2781, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2782, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2783, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2784, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2785, "paper_v0": [0, 0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2786, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2787, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2788, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2790, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2791, "paper_v0": [0, 0, 1, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 1], "astra_blind": [0, 0, 1, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2792, "paper_v0": [0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2793, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2794, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2795, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2796, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2797, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2798, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2799, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2800, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2801, "paper_v0": [0, 0, 1], "sol_v1_clean": [0, 0, 1], "astra_blind": [0, 0, 1], "astra_blind_v0": [0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2802, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2803, "paper_v0": [0, 1, 1, 1, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 1, 1, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2804, "paper_v0": [0, 1, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2805, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2806, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2807, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2808, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2809, "paper_v0": [0, 1], "sol_v1_clean": [0, 1], "astra_blind": [0, 1], "astra_blind_v0": [0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2810, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2811, "paper_v0": [1, 0, 0, 0, 1, 1], "sol_v1_clean": [1, 0, 0, 0, 1, 1], "astra_blind": [1, 0, 0, 0, 1, 1], "astra_blind_v0": [1, 0, 0, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2812, "paper_v0": [0, 1, 1, 0, 0, 1, 0], "sol_v1_clean": [0, 1, 1, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2813, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2814, "paper_v0": [0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2815, "paper_v0": [0, 1, 0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2816, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2818, "paper_v0": [0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2819, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2820, "paper_v0": [0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2821, "paper_v0": [0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2822, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2823, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2824, "paper_v0": [0, 0, 0, 0, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2825, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2826, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2827, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2828, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2829, "paper_v0": [1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1], "sol_v1_clean": [1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2830, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2831, "paper_v0": [0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2832, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2833, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2834, "paper_v0": [0, 1, 1, 1, 0], "sol_v1_clean": [0, 1, 1, 1, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2835, "paper_v0": [0, 0, 0, 1, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 1, 0, 1, 1], "astra_blind": [0, 0, 0, 1, 0, 1, 1], "astra_blind_v0": [0, 0, 0, 1, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2836, "paper_v0": [1, 0, 0], "sol_v1_clean": [1, 0, 0], "astra_blind": [1, 0, 0], "astra_blind_v0": [1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2837, "paper_v0": [0, 1, 0, 1, 0, 0, 1], "sol_v1_clean": [0, 1, 0, 1, 0, 0, 1], "astra_blind": [0, 1, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2838, "paper_v0": [0, 1, 0, 0, 0, 1, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 1, 1, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 1, 1, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 1, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2839, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2840, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2841, "paper_v0": [1, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 1, 0, 0, 0, 0, 0], "astra_blind": [1, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2842, "paper_v0": [0, 0, 0, 1, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 1, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2843, "paper_v0": [0, 0, 1, 0, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2844, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2845, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2846, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2847, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2848, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2849, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2850, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2851, "paper_v0": [0, 1, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2852, "paper_v0": [0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2853, "paper_v0": [1, 0], "sol_v1_clean": [1, 0], "astra_blind": [1, 0], "astra_blind_v0": [1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2854, "paper_v0": [1, 0, 0, 0, 1], "sol_v1_clean": [1, 0, 0, 0, 1], "astra_blind": [1, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2855, "paper_v0": [0, 0, 1, 0], "sol_v1_clean": [0, 0, 1, 0], "astra_blind": [0, 0, 1, 0], "astra_blind_v0": [0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2856, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2857, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2858, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2859, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2860, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2861, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2862, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2863, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2864, "paper_v0": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2865, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2866, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2867, "paper_v0": [0, 0, 1], "sol_v1_clean": [0, 0, 1], "astra_blind": [0, 0, 1], "astra_blind_v0": [0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2868, "paper_v0": [0, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0], "astra_blind": [0, 1, 0, 0], "astra_blind_v0": [0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2869, "paper_v0": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2870, "paper_v0": [0, 0, 0, 0, 1, 1, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 1, 1, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2871, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2872, "paper_v0": [0, 0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2873, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2874, "paper_v0": [0, 0, 1, 1, 0, 0], "sol_v1_clean": [0, 0, 1, 1, 0, 0], "astra_blind": [0, 0, 1, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2875, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2876, "paper_v0": [1, 0, 1, 1, 1, 0], "sol_v1_clean": [1, 0, 1, 1, 1, 0], "astra_blind": [1, 0, 1, 1, 1, 0], "astra_blind_v0": [1, 0, 1, 1, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2877, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2878, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2879, "paper_v0": [0, 0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2880, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2881, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2882, "paper_v0": [0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2883, "paper_v0": [1, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0], "astra_blind": [1, 1, 1, 0], "astra_blind_v0": [1, 1, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2884, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2885, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2886, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2887, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2888, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 1, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2889, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2890, "paper_v0": [1, 1, 1, 0], "sol_v1_clean": [1, 1, 1, 0], "astra_blind": [0, 1, 1, 0], "astra_blind_v0": [0, 1, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2891, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2892, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2893, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2894, "paper_v0": [1], "sol_v1_clean": [1], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2895, "paper_v0": [0, 0, 1, 1, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 1, 1, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2896, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2897, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2898, "paper_v0": [0, 1, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2899, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2900, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2901, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2902, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2903, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2904, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2905, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2906, "paper_v0": [1, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 1, 0], "astra_blind_v0": [1, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2907, "paper_v0": [0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2908, "paper_v0": [1, 0, 1, 0, 0, 0], "sol_v1_clean": [1, 0, 1, 0, 0, 0], "astra_blind": [1, 0, 1, 0, 0, 0], "astra_blind_v0": [1, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2909, "paper_v0": [0, 0, 1], "sol_v1_clean": [0, 0, 1], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2910, "paper_v0": [0, 0, 0, 1, 0, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 1, 0, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2911, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2912, "paper_v0": [0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2913, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2914, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2915, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2916, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2917, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2918, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2919, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2920, "paper_v0": [0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2921, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2922, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2923, "paper_v0": [0, 0, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2924, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2925, "paper_v0": [1, 1], "sol_v1_clean": [1, 1], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2926, "paper_v0": [0, 1, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 1, 0, 0, 0], "astra_blind": [0, 1, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2927, "paper_v0": [0, 1], "sol_v1_clean": [0, 1], "astra_blind": [0, 1], "astra_blind_v0": [0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2928, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2929, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2930, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2931, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2932, "paper_v0": [1, 1, 0, 0], "sol_v1_clean": [1, 1, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2933, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2934, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2935, "paper_v0": [0, 0, 0, 1, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2936, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": null, "astra_blind_v0": null}
+{"case_id": "rt-qwen35", "global_index": 2937, "paper_v0": [0, 0, 0, 0, 0, 1, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 1, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2938, "paper_v0": [0, 1, 0, 0, 0, 1, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 1, 1, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2939, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2940, "paper_v0": [0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2941, "paper_v0": [0, 1, 0, 0, 1, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 0, 1, 0, 1, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2942, "paper_v0": [0, 0, 0, 0, 1, 0, 0, 1], "sol_v1_clean": [0, 0, 0, 0, 1, 0, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1]}
+{"case_id": "rt-qwen35", "global_index": 2943, "paper_v0": [0, 1, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 1, 0, 0, 0], "astra_blind": [1, 1, 1, 0, 0, 0], "astra_blind_v0": [1, 1, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2944, "paper_v0": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2945, "paper_v0": [1, 0, 0, 1, 1, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 1, 1, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2946, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2947, "paper_v0": [0, 0, 1, 0, 1], "sol_v1_clean": [0, 0, 1, 0, 1], "astra_blind": [0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2948, "paper_v0": [0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2949, "paper_v0": [0], "sol_v1_clean": [0], "astra_blind": [0], "astra_blind_v0": [0]}
+{"case_id": "rt-qwen35", "global_index": 2950, "paper_v0": [0, 0], "sol_v1_clean": [0, 0], "astra_blind": [0, 0], "astra_blind_v0": [0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2951, "paper_v0": [0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2952, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 1, 0], "astra_blind_v0": [0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2953, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2954, "paper_v0": [0, 1, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2955, "paper_v0": [0, 1, 0, 0, 1, 1, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 1, 1, 0, 0], "astra_blind": [0, 1, 0, 0, 1, 1, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 1, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2956, "paper_v0": [0, 1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2957, "paper_v0": [1, 0, 0, 0, 0, 0, 0], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 0], "astra_blind": [1, 0, 0, 0, 0, 0, 0], "astra_blind_v0": [1, 0, 0, 0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2958, "paper_v0": [0, 1, 0, 0, 0, 1, 0, 0, 1, 0], "sol_v1_clean": [0, 1, 0, 0, 0, 1, 0, 0, 1, 0], "astra_blind": [0, 1, 0, 0, 0, 1, 0, 0, 1, 1], "astra_blind_v0": [0, 1, 0, 0, 0, 1, 0, 0, 1, 1]}
+{"case_id": "rt-qwen35", "global_index": 2959, "paper_v0": [1, 0, 0, 0, 0, 0, 1, 0, 1], "sol_v1_clean": [1, 0, 0, 0, 0, 0, 1, 0, 1], "astra_blind": [0, 0, 0, 0, 0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2960, "paper_v0": [0, 0, 0], "sol_v1_clean": [0, 0, 0], "astra_blind": [0, 0, 0], "astra_blind_v0": [0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2961, "paper_v0": [0, 0, 1, 0, 0], "sol_v1_clean": [0, 0, 1, 0, 0], "astra_blind": [0, 0, 1, 0, 0], "astra_blind_v0": [0, 0, 1, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2962, "paper_v0": [0, 0, 0, 0], "sol_v1_clean": [0, 0, 0, 0], "astra_blind": [0, 0, 0, 0], "astra_blind_v0": [0, 0, 0, 0]}
+{"case_id": "rt-qwen35", "global_index": 2963, "paper_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0], "sol_v1_clean": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind": [0, 0, 0, 0, 0, 0, 0, 1, 0], "astra_blind_v0": [0, 0, 0, 0, 0, 0, 0, 1, 0]}
+{"case_id": "rt-qwen35", "global_index": 2964, "paper_v0": [0, 1, 1, 0, 1, 0, 0, 0], "sol_v1_clean": [0, 1, 1, 0, 1, 0, 0, 0], "astra_blind": [0, 1, 0, 0, 1, 0, 0, 0], "astra_blind_v0": [0, 1, 0, 0, 1, 0, 0, 0]}
