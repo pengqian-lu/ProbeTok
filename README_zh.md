@@ -70,7 +70,7 @@ out = session.generate_with_detection(prompt_ids, detector, mode="fused", thresh
 
 ### 场景 B：为外部或闭源模型回答打分
 
-使用开源宿主 LLM 加载 **ProbeTok-sel** 权重即可为外部或闭源模型回答打分（RAG 用 [checkpoints/expanded_sel/rt-qwen35_i101.pt](checkpoints/expanded_sel/rt-qwen35_i101.pt)，非 RAG 用 [checkpoints/closedbook_sel/cb-qwen35_i101.pt](checkpoints/closedbook_sel/cb-qwen35_i101.pt)）。无需标注，也无需预先分句：代码会自动分句，并默认在选中读出层截断前向计算。
+使用开源宿主 LLM 加载 **ProbeTok-sel** 权重即可为外部或闭源模型回答打分（例如 RAG 场景使用 [checkpoints/expanded_sel/rt-qwen35_i101.pt](checkpoints/expanded_sel/rt-qwen35_i101.pt)）。无需标注，也无需预先分句：代码会自动分句，并默认在选中读出层截断前向计算。
 
 ```python
 from probetok import load_checkpoint, score_response
@@ -95,7 +95,7 @@ probetok score \
 ```
 
 - **新数据集上的分句提醒**：ProbeTok 在每个句子边界处插入探针，因此分句是否准确会直接影响幻觉检测效果。内置分句器（[probetok/splitter.py](probetok/splitter.py)）针对常规英文文本设计（支持常见缩写、小数和行首列表）。将 ProbeTok 用于格式不同的新数据集（如非英文文本、行内编号、代码或表格）前，请务必根据语料特点调整分句规则，或在输入 JSONL 中直接提供预先切好的 `sentences`，确保每次探测落在完整的句子边界上。
-- **零样本适用范围**：零样本外部打分在提供检索文档的 RAG 场景下迁移最好。附带的闭卷权重是在事实问答（TriviaQA）上训练的，用于其他非 RAG 领域时建议参考场景 C 用少量域内数据训练。
+- **域内与跨域使用建议**：附带的 RAG 权重可直接用于常规英文 RAG 回答。若用于新领域、非 RAG 任务或特殊输出格式，建议参考场景 C 用约 500 条自有标注回答训练专属检测器。
 
 ### 场景 C：在自有数据上训练
 

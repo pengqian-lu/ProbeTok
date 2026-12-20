@@ -70,7 +70,7 @@ out = session.generate_with_detection(prompt_ids, detector, mode="fused", thresh
 
 ### Scenario B: Scoring External or Closed-Source Responses
 
-External or closed-source model responses are scored with **ProbeTok-sel** on an open host LLM (use [checkpoints/expanded_sel/rt-qwen35_i101.pt](checkpoints/expanded_sel/rt-qwen35_i101.pt) for RAG, or [checkpoints/closedbook_sel/cb-qwen35_i101.pt](checkpoints/closedbook_sel/cb-qwen35_i101.pt) for non-RAG). No labels or pre-split sentences are needed: each response is split automatically and the forward pass stops at the selected readout layer by default.
+External or closed-source model responses are scored with **ProbeTok-sel** on an open host LLM (for example, [checkpoints/expanded_sel/rt-qwen35_i101.pt](checkpoints/expanded_sel/rt-qwen35_i101.pt) for RAG). No labels or pre-split sentences are needed: each response is split automatically and the forward pass stops at the selected readout layer by default.
 
 ```python
 from probetok import load_checkpoint, score_response
@@ -95,7 +95,7 @@ probetok score \
 ```
 
 - **Sentence splitting on new datasets**: ProbeTok probes at each sentence boundary, so splitting accuracy directly affects detection quality. The built-in splitter ([probetok/splitter.py](probetok/splitter.py)) targets standard English prose (common abbreviations, decimals, and line-leading lists). Before applying ProbeTok to datasets with different formatting (such as non-English text, inline numbering, code, or tables), adapt the splitting rules or pass pre-split `sentences` in your JSONL input so every check lands on a clean sentence boundary.
-- **Zero-shot scope**: Zero-shot external scoring transfers best in RAG settings where retrieved documents are provided. The released closed-book checkpoint is trained on factual QA (TriviaQA), so for other non-RAG domains we recommend training on a small in-domain set (Scenario C).
+- **In-domain vs. out-of-domain**: The released RAG checkpoints work well out of the box on standard English RAG responses. For new domains, non-RAG tasks, or specialized output formats, we recommend training a dedicated ProbeTok detector on roughly 500 labeled responses from your domain (Scenario C).
 
 ### Scenario C: Training on Your Own Data
 
