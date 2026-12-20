@@ -70,12 +70,27 @@ out = session.generate_with_detection(prompt_ids, detector, mode="fused", thresh
 
 ### 场景 B：为外部或闭源模型回答打分
 
+使用开源宿主 LLM 加载 **ProbeTok-sel** 权重即可为外部或闭源模型回答打分（RAG 用 [checkpoints/expanded_sel/rt-qwen35_i101.pt](checkpoints/expanded_sel/rt-qwen35_i101.pt)，非 RAG 用 [checkpoints/closedbook_sel/cb-qwen35_i101.pt](checkpoints/closedbook_sel/cb-qwen35_i101.pt)）。无需标注，也无需预先分句：代码会自动分句，并默认在选中读出层截断前向计算。
+
+```python
+from probetok import load_checkpoint, score_response
+from probetok.backbones import get_backbone
+
+bundle = get_backbone("qwen35").load(device="cuda")
+detector, _ = load_checkpoint("checkpoints/expanded_sel/rt-qwen35_i101.pt")
+out = score_response(bundle, detector, prompt="...", response="...")
+for sent in out["sentences"]:
+    print(f"[logit={sent['logit']:+.3f} prob={sent['prob']:.3f}] {sent['text']}")
+```
+
+批量 JSONL 打分时，每行只需提供 `prompt` 和 `response`，传入 `--split all` 会忽略 `split` 字段并给全部行打分：
+
 ```bash
 probetok score \
   --backbone qwen35 \
   --checkpoint checkpoints/expanded_sel/rt-qwen35_i101.pt \
   --data your_responses.jsonl \
-  --split test \
+  --split all \
   --out scored_predictions.jsonl
 ```
 

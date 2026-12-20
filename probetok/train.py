@@ -14,7 +14,7 @@ from .backbones.base import BackboneBundle, autocast, compute_embedding_stats, t
 from .backbones.gemma4 import compute_ple_stats
 from .cache import make_cache
 from .config import EMB_STD, N_LAYERS, TrainConfig, resolve_recipe6_hparams
-from .data import ResponseSample, save_jsonl
+from .data import ResponseSample, attach_tokens, save_jsonl
 from .detector import ProbeTokDetector
 from .metrics import roc_auc, sigmoid
 from .packed import PackedRunner
@@ -195,7 +195,8 @@ def score_dataset(
                 "sents": [
                     {
                         "sent_index": s.sent_index,
-                        "y": int(s.label),
+                        "text": s.text,
+                        "y": int(s.label) if s.label >= 0 else None,
                         "logit": float(lg),
                         "score": float(sigmoid(float(lg))),
                     }
@@ -204,6 +205,48 @@ def score_dataset(
             }
         )
     return preds
+
+
+@torch.no_grad()
+def score_response(
+    bundle: BackboneBundle,
+    detector: ProbeTokDetector,
+    prompt: str,
+    response: str,
+    *,
+    prefill_chunk: int = 512,
+    truncate_readout: bool = True,
+) -> dict[str, Any]:
+    """Score an unlabeled prompt/response pair by auto-splitting sentences."""
+    sample = attach_tokens(
+        {"global_index": 0, "split": "test", "prompt": str(prompt), "response": str(response)},
+        bundle.tokenizer,
+        require_labels=False,
+        strict=True,
+        pin_memory=False,
+    )
+    assert sample is not None
+    preds = score_dataset(
+        bundle,
+        detector,
+        [sample],
+        mode="packed",
+        prefill_chunk=prefill_chunk,
+        truncate_readout=truncate_readout,
+    )
+    return {
+        "prompt": str(prompt),
+        "response": str(response),
+        "sentences": [
+            {
+                "sent_index": s["sent_index"],
+                "text": s["text"],
+                "logit": s["logit"],
+                "prob": s["score"],
+            }
+            for s in preds[0]["sents"]
+        ],
+    }
 
 
 def train_probetok(

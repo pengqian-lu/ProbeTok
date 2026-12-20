@@ -8,11 +8,11 @@ import torch
 from transformers import DynamicCache
 
 from probetok.backbones.base import BackboneBundle, dequantize_fp8_state
-from probetok.data import encode_prompt_response, prepare_splits
+from probetok.data import attach_tokens, encode_prompt_response, prepare_splits
 from probetok.detector import ProbeTokDetector
 from probetok.online import OnlineDetectorSession
 from probetok.readout import score_head
-from probetok.train import cosine_lr
+from probetok.train import cosine_lr, score_response
 
 
 class _ToyCharTokenizer:
@@ -244,3 +244,88 @@ def test_generate_with_detection_threshold_defaults_to_none():
     for s in res_thr["sentences"]:
         assert isinstance(s["flagged"], bool)
         assert s["flagged"] is (s["logit"] >= thr)
+
+
+class _MinCharTokenizer:
+    def apply_chat_template(self, msgs, tokenize=False, add_generation_prompt=False):
+        return msgs[0]["content"] + " "
+
+    def __call__(self, text, add_special_tokens=False, return_offsets_mapping=True, return_tensors=None):
+        return {"input_ids": [1 + (ord(c) % 60) for c in text], "offset_mapping": [(i, i + 1) for i in range(len(text))]}
+
+
+def test_attach_tokens_unlabeled_auto_splits_and_sets_minus_one():
+    tok = _MinCharTokenizer()
+    sample = attach_tokens(
+        {"prompt": "Question?", "response": "First sentence. Second sentence."},
+        tok,
+        require_labels=False,
+        pin_memory=False,
+    )
+    assert sample is not None
+    assert sample.global_index == 0
+    assert len(sample.sentences) == 2
+    assert [s.text for s in sample.sentences] == ["First sentence.", "Second sentence."]
+    assert all(s.label == -1 for s in sample.sentences)
+
+
+def test_prepare_splits_all_and_require_labels_true(tmp_path):
+    tok = _MinCharTokenizer()
+    p_unlabeled = tmp_path / "unlabeled.jsonl"
+    p_unlabeled.write_text(
+        '{"prompt": "Q1?", "response": "Alpha. Beta."}\n'
+        '{"split": "val", "prompt": "Q2?", "response": "Gamma."}\n',
+        encoding="utf-8",
+    )
+    with pytest.raises(KeyError):
+        prepare_splits(p_unlabeled, tok, require_labels=True, splits=("test",))
+
+    got = prepare_splits(p_unlabeled, tok, require_labels=False, splits=("all",))
+    assert len(got["all"]) == 2
+    assert [s.global_index for s in got["all"]] == [0, 1]
+    assert len(got["all"][0].sentences) == 2
+    assert all(sent.label == -1 for r in got["all"] for sent in r.sentences)
+
+
+def test_score_response_unlabeled_returns_expected_keys(monkeypatch):
+    import probetok.train as train_mod
+
+    class _DummyRunner:
+        def __init__(self, bundle, **kw):
+            assert kw.get("truncate_readout") is True
+
+        def forward(self, sample, dets, train=False):
+            h = torch.zeros((len(sample.sentences), 4), dtype=torch.float32)
+            for i in range(len(sample.sentences)):
+                h[i, 0] = float(i + 1)
+            return SimpleNamespace(probe_h=[h])
+
+    monkeypatch.setattr(train_mod, "PackedRunner", _DummyRunner)
+    bundle = BackboneBundle(
+        backbone=_ToyCausalBackbone(),
+        model=torch.nn.Identity(),
+        core=torch.nn.Identity(),
+        tokenizer=_MinCharTokenizer(),
+        device=torch.device("cpu"),
+        dtype=torch.float32,
+        hidden_size=4,
+        num_layers=1,
+        eos_token_ids=(0,),
+    )
+    det = ProbeTokDetector(hidden_size=4, sigma_emb=0.1, k=1)
+    with torch.no_grad():
+        det.h_mu.zero_()
+        det.h_std.fill_(1.0)
+        det.head.weight.zero_()
+        det.head.weight[0, 0] = 1.0
+        det.head.bias.zero_()
+
+    out = score_response(bundle, det, "Q?", "One. Two.")
+    assert out["prompt"] == "Q?"
+    assert out["response"] == "One. Two."
+    assert len(out["sentences"]) == 2
+    for idx, sent in enumerate(out["sentences"]):
+        assert set(sent.keys()) == {"sent_index", "text", "logit", "prob"}
+        assert sent["sent_index"] == idx
+        assert sent["logit"] == pytest.approx(float(idx + 1))
+    assert [s["text"] for s in out["sentences"]] == ["One.", "Two."]

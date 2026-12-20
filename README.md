@@ -70,12 +70,27 @@ out = session.generate_with_detection(prompt_ids, detector, mode="fused", thresh
 
 ### Scenario B: Scoring External or Closed-Source Responses
 
+External or closed-source model responses are scored with **ProbeTok-sel** on an open host LLM (use [checkpoints/expanded_sel/rt-qwen35_i101.pt](checkpoints/expanded_sel/rt-qwen35_i101.pt) for RAG, or [checkpoints/closedbook_sel/cb-qwen35_i101.pt](checkpoints/closedbook_sel/cb-qwen35_i101.pt) for non-RAG). No labels or pre-split sentences are needed: each response is split automatically and the forward pass stops at the selected readout layer by default.
+
+```python
+from probetok import load_checkpoint, score_response
+from probetok.backbones import get_backbone
+
+bundle = get_backbone("qwen35").load(device="cuda")
+detector, _ = load_checkpoint("checkpoints/expanded_sel/rt-qwen35_i101.pt")
+out = score_response(bundle, detector, prompt="...", response="...")
+for sent in out["sentences"]:
+    print(f"[logit={sent['logit']:+.3f} prob={sent['prob']:.3f}] {sent['text']}")
+```
+
+For batch JSONL scoring, each line only needs `prompt` and `response`, and `--split all` scores every line regardless of any `split` field:
+
 ```bash
 probetok score \
   --backbone qwen35 \
   --checkpoint checkpoints/expanded_sel/rt-qwen35_i101.pt \
   --data your_responses.jsonl \
-  --split test \
+  --split all \
   --out scored_predictions.jsonl
 ```
 

@@ -9,6 +9,8 @@ from typing import Any, Iterable, Sequence
 
 import torch
 
+from .splitter import split_sentences
+
 
 @dataclass
 class SentenceSpan:
@@ -133,11 +135,13 @@ def attach_tokens(
     tokenizer: Any,
     *,
     label_key: str = "y",
+    require_labels: bool = True,
     strict: bool = True,
     pin_memory: bool = True,
+    default_global_index: int = 0,
 ) -> ResponseSample | None:
     """Tokenize one dataset record and align every sentence span to its token indices."""
-    gi = int(record["global_index"])
+    gi = int(record.get("global_index", default_global_index))
     try:
         enc = encode_prompt_response(tokenizer, str(record["prompt"]), str(record["response"]))
     except Exception as exc:
@@ -145,11 +149,20 @@ def attach_tokens(
             raise RuntimeError(f"Failed encoding global_index={gi}: {exc}") from exc
         return None
 
+    if not require_labels and not record.get("sentences"):
+        raw_sents = split_sentences(str(record["response"]))
+    else:
+        raw_sents = record["sentences"]
+
     sents: list[SentenceSpan] = []
-    for pos, s in enumerate(record["sentences"]):
-        if label_key not in s:
-            raise KeyError(f"Missing label_key={label_key!r} on gi={gi} sent={pos}")
-        label_val = int(s[label_key])
+    for pos, s in enumerate(raw_sents):
+        raw_label = s.get(label_key)
+        if raw_label is None:
+            if require_labels:
+                raise KeyError(f"Missing label_key={label_key!r} on gi={gi} sent={pos}")
+            label_val = -1
+        else:
+            label_val = int(raw_label)
         span = sentence_token_span(
             enc["offset_mapping"],
             enc["prompt_char_len"],
@@ -203,20 +216,29 @@ def prepare_splits(
     tokenizer: Any,
     *,
     label_key: str = "y",
+    require_labels: bool = True,
     strict: bool = True,
     splits: Sequence[str] = ("train", "val", "test"),
     limit_per_split: int = 0,
 ) -> dict[str, list[ResponseSample]]:
     """Load a dataset JSONL(.gz) and tokenize all requested splits."""
     want = set(splits)
+    want_all = "all" in want
     by_split: dict[str, list[ResponseSample]] = {sp: [] for sp in splits}
-    for rec in load_jsonl(path):
-        sp = str(rec.get("split", "test"))
+    for seq_idx, rec in enumerate(load_jsonl(path)):
+        sp = "all" if want_all else str(rec.get("split", "test"))
         if sp not in want:
             continue
         if limit_per_split > 0 and len(by_split[sp]) >= limit_per_split:
             continue
-        sample = attach_tokens(rec, tokenizer, label_key=label_key, strict=strict)
+        sample = attach_tokens(
+            rec,
+            tokenizer,
+            label_key=label_key,
+            require_labels=require_labels,
+            strict=strict,
+            default_global_index=seq_idx,
+        )
         if sample is not None:
             by_split[sp].append(sample)
     return by_split

@@ -28,6 +28,7 @@ def _cmd_score(args: argparse.Namespace) -> int:
         args.data,
         bundle.tokenizer,
         label_key=args.label_key,
+        require_labels=False,
         splits=(args.split,),
         limit_per_split=args.limit,
     )
@@ -42,8 +43,10 @@ def _cmd_score(args: argparse.Namespace) -> int:
     )
     ys = [s["y"] for r in preds for s in r["sents"]]
     sc = [s["score"] for r in preds for s in r["sents"]]
-    auc = roc_auc(ys, sc)
-    print(json.dumps({"n_responses": len(preds), "n_sentences": len(ys), "auroc": round(auc, 6)}))
+    summary: dict[str, object] = {"n_responses": len(preds), "n_sentences": len(sc)}
+    if ys and all(y is not None for y in ys) and set(ys) == {0, 1}:
+        summary["auroc"] = round(roc_auc(ys, sc), 6)
+    print(json.dumps(summary))
     if args.out:
         save_jsonl(args.out, preds)
     return 0
@@ -165,11 +168,11 @@ def main(argv: list[str] | None = None) -> int:
     p_score.add_argument("--checkpoint", type=Path, required=True)
     p_score.add_argument("--data", type=Path, required=True)
     p_score.add_argument("--backbone", choices=tuple(BACKBONES), default=None)
-    p_score.add_argument("--split", default="test", choices=("train", "val", "test"))
+    p_score.add_argument("--split", default="test", choices=("train", "val", "test", "all"))
     p_score.add_argument("--label-key", default="y")
     p_score.add_argument("--mode", default="packed", choices=("packed", "sequential"))
     p_score.add_argument("--read-layer", type=int, default=None)
-    p_score.add_argument("--truncate-layers", action="store_true")
+    p_score.add_argument("--truncate-layers", action=argparse.BooleanOptionalAction, default=True)
     p_score.add_argument("--prefill-chunk", type=int, default=512)
     p_score.add_argument("--limit", type=int, default=0)
     p_score.add_argument("--device", default="cuda")
